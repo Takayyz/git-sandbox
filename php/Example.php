@@ -13,6 +13,6 @@ final class Example
      */
     public function handle(): string
     {
-        return 'baseの実装';
+        return 'baseの実装' . ' + bの実装';
     }
 }
